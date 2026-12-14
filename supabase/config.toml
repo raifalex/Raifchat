@@ -1,0 +1,8 @@
+# Set project_id to your Supabase project ref (Settings > General)
+project_id = "YOUR_PROJECT_REF"
+
+[functions.ig-api]
+verify_jwt = false
+
+[functions.ig-webhook]
+verify_jwt = false
