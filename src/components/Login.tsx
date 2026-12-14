@@ -21,7 +21,7 @@ export default function Login() {
         const { data, error } = await supabase.auth.signUp({
           email,
           password,
-          options: { data: { invite_code: invite.trim() }, emailRedirectTo: window.location.origin },
+          options: { data: { invite_code: invite.trim() }, emailRedirectTo: window.location.origin + import.meta.env.BASE_URL },
         });
         if (error) throw error;
         if (!data.session) setMsg({ ok: true, text: "Готово. Подтвердите email по ссылке из письма, затем войдите." });

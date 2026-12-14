@@ -32,7 +32,7 @@
 2. Впишите его ref в `supabase/config.toml` (`project_id`).
 3. Примените базу: `supabase link --project-ref ВАШ_REF && supabase db push`
    (или вставьте файл из `supabase/migrations/` в SQL Editor и выполните).
-4. Authentication → URL Configuration → **Site URL** = адрес вашего приложения (например `https://raifchat.vercel.app`).
+4. Authentication → URL Configuration → **Site URL** = адрес вашего приложения (например `https://raifalex.github.io/Raifchat/`).
 
 ### 2. Приложение Meta
 
@@ -56,14 +56,13 @@ supabase functions deploy ig-webhook
 
 Порядок важен: сначала функции, потом нажимайте **Verify and save** в настройках вебхука у Meta.
 
-### 4. Интерфейс
+### 4. Интерфейс (бесплатно, GitHub Pages)
 
-Залейте репозиторий на Vercel и добавьте переменные окружения (Supabase → Project Settings → API):
+Сайт собирается и публикуется автоматически при каждом push в `main` (`.github/workflows/pages.yml`).
 
-```
-VITE_SUPABASE_URL=https://ВАШ_REF.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=anon public key
-```
+Один раз: Settings → Pages → Source: **GitHub Actions**. Адрес: `https://raifalex.github.io/Raifchat/`
+
+В Supabase → Authentication → URL Configuration: Site URL и Redirect URLs = этот адрес.
 
 Откройте сайт и **сразу** зарегистрируйтесь: первый зарегистрированный становится администратором.
 
